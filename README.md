@@ -274,9 +274,9 @@ If you find an issue, feel free to create an issue on GitHub or a pull request.
 ## Credits
 
 Menus was created by Benni Mack and is maintained by
-[b13 GmbH](https://b13.com/?utm_source=menus&utm_medium=readme), Stuttgart, Germany.
+[b13 GmbH](https://b13.com/?utm_source=readme&utm_medium=referral&utm_campaign=menus), Stuttgart, Germany.
 
-[Find more TYPO3 extensions we have developed](https://b13.com/typo3-extensions?utm_source=menus&utm_medium=readme)
+[Find more TYPO3 extensions we have developed](https://b13.com/typo3-extensions?utm_source=readme&utm_medium=referral&utm_campaign=menus)
 that help us deliver value in client projects. As part of our work, we focus on
 testing and best practices to ensure long-term performance, reliability, and
 results in all our code.
