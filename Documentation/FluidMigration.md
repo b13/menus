@@ -1,44 +1,53 @@
-Migrate TypoScript for Fluid-based solution
--------------------------------------------
+# Migrating from MenuProcessor
+
+## Migrate TypoScript for Fluid-Based Solution
 
 general Menu
 
-    -            dataProcessing.10 = TYPO3\CMS\Frontend\DataProcessing\MenuProcessor
-    -            dataProcessing.10.level = 2
-    +            dataProcessing.10 = B13\Menus\DataProcessing\TreeMenu
-    +            dataProcessing.10.depth = 2
+```diff
+-            dataProcessing.10 = TYPO3\CMS\Frontend\DataProcessing\MenuProcessor
+-            dataProcessing.10.level = 2
++            dataProcessing.10 = B13\Menus\DataProcessing\TreeMenu
++            dataProcessing.10.depth = 2
+```
 
 special directory
 
-    -            dataProcessing.10 = TYPO3\CMS\Frontend\DataProcessing\MenuProcessor
-    -            dataProcessing.special = directory
-    -            dataProcessing.special.value = 34
-    +            dataProcessing.10 = B13\Menus\DataProcessing\TreeMenu
-    +            dataProcessing.entryPoints = 34
+```diff
+-            dataProcessing.10 = TYPO3\CMS\Frontend\DataProcessing\MenuProcessor
+-            dataProcessing.special = directory
+-            dataProcessing.special.value = 34
++            dataProcessing.10 = B13\Menus\DataProcessing\TreeMenu
++            dataProcessing.entryPoints = 34
+```
 
 special list
 
-    -            dataProcessing.10 = TYPO3\CMS\Frontend\DataProcessing\MenuProcessor
-    -            dataProcessing.special = list
-    -            dataProcessing.special.value = 34,22
-    +            dataProcessing.10 = B13\Menus\DataProcessing\ListMenu
-    +            dataProcessing.pages = 34,22
+```diff
+-            dataProcessing.10 = TYPO3\CMS\Frontend\DataProcessing\MenuProcessor
+-            dataProcessing.special = list
+-            dataProcessing.special.value = 34,22
++            dataProcessing.10 = B13\Menus\DataProcessing\ListMenu
++            dataProcessing.pages = 34,22
+```
 
 special language
 
-    -            dataProcessing.10 = TYPO3\CMS\Frontend\DataProcessing\MenuProcessor
-    -            dataProcessing.special = language
-    +            dataProcessing.10 = B13\Menus\DataProcessing\LanguageMenu
+```diff
+-            dataProcessing.10 = TYPO3\CMS\Frontend\DataProcessing\MenuProcessor
+-            dataProcessing.special = language
++            dataProcessing.10 = B13\Menus\DataProcessing\LanguageMenu
+```
 
 special breadcrumbs
 
-    -            dataProcessing.10 = TYPO3\CMS\Frontend\DataProcessing\MenuProcessor
-    -            dataProcessing.10.special = rootline
-    +            dataProcessing.10 = B13\Menus\DataProcessing\BreadcrumbsMenu
+```diff
+-            dataProcessing.10 = TYPO3\CMS\Frontend\DataProcessing\MenuProcessor
+-            dataProcessing.10.special = rootline
++            dataProcessing.10 = B13\Menus\DataProcessing\BreadcrumbsMenu
+```
 
-
-Migrate Templates for Fluid-based solution
--------------------------------------------
+## Migrate Templates for Fluid-Based Solution
 
 * menuItem.children -> menuItem.hasSubpages or menuItem.subpages
 * menuItem.data -> is dropped, properties direct in menuItem
@@ -47,5 +56,3 @@ Migrate Templates for Fluid-based solution
 * menuItem.current -> menuItem.isCurrentPage
 * menuItem.active -> menuItem.isInRootLine
 * menuItem.title -> menuItem.nav_title
-
-
