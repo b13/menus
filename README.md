@@ -19,6 +19,8 @@ list menus, and breadcrumbs.
 
 TYPO3 v12.4 LTS, v13.4 LTS, and v14.3, PHP 8.3+.
 
+Release notes live in [CHANGELOG.md](CHANGELOG.md).
+
 ## Installation
 
 ```bash
