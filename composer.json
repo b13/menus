@@ -5,6 +5,7 @@
   "description": "Menus - Easy and fast menus for TYPO3 Frontends",
   "homepage": "https://b13.com/typo3-extensions/menus?utm_source=packagist&utm_medium=referral&utm_campaign=menus",
   "support": {
+    "docs": "https://b13.com/typo3-extensions/menus/documentation?utm_source=packagist&utm_medium=referral&utm_campaign=menus",
     "issues": "https://github.com/b13/menus/issues",
     "source": "https://github.com/b13/menus"
   },
