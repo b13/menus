@@ -3,6 +3,11 @@
   "type": "typo3-cms-extension",
   "license": "GPL-2.0-or-later",
   "description": "Menus - Easy and fast menus for TYPO3 Frontends",
+  "homepage": "https://b13.com/typo3-extensions/menus?utm_source=packagist&utm_medium=referral&utm_campaign=menus",
+  "support": {
+    "issues": "https://github.com/b13/menus/issues",
+    "source": "https://github.com/b13/menus"
+  },
   "require": {
     "php": "^8.3",
     "typo3/cms-core": "^12.4 || ^13.4 || ^14.3",
