@@ -99,8 +99,8 @@ class CacheHelper
     /**
      * Fetch all IDs of a tree recursively, in order to tag the cache entries properly.
      *
-     * Only pages which have subpages are included, as the "leave pages" are detected on cache flush.
-     * This reduces the amount of tags in the cache.
+     * Pages whose subpages were not looked up (last level of a tree, list menus) are not included,
+     * as they are detected on cache flush. This reduces the amount of tags in the cache.
      *
      * @param array $pages
      * @return int[] a flat array with only the IDs (as integer)
@@ -117,6 +117,10 @@ class CacheHelper
                 $pageIds = array_merge($pageIds, $this->getAllPageIdsFromItems($page['subpages']));
             } else {
                 $pageIds[] = (int)$page['pid'];
+                // Subpages were looked up, but none is visible yet. Without this tag, the first one would not show up.
+                if (isset($page['subpages'])) {
+                    $pageIds[] = (int)$page['uid'];
+                }
             }
         }
         return $pageIds;
